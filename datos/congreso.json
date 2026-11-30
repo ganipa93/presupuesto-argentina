@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-23",
+ "actualizado": "2026-11-30",
  "etapas": [
   {
    "id": "envio",
@@ -51,26 +51,26 @@
   },
   {
    "id": "diputados",
-   "fecha": "2026-11-25",
-   "fecha_texto": "25 de noviembre (previsto, sin convocatoria formal)",
-   "estado": "proximo",
-   "titulo": "Sesión en la Cámara de Diputados",
-   "detalle": "El oficialismo quiere llevar el Presupuesto al recinto el miércoles 25 de noviembre. Al 22 de noviembre la sesión todavía no estaba convocada formalmente: la sesión del miércoles 18 fracasó por falta de quórum y siguen las diferencias con aliados por biocombustibles. El Poder Ejecutivo anunció que convocará a sesiones extraordinarias.",
+   "fecha": "2026-11-27",
+   "fecha_texto": "27 de noviembre (madrugada)",
+   "estado": "hecho",
+   "titulo": "Media sanción en la Cámara de Diputados",
+   "detalle": "Tras una sesión de más de 12 horas que terminó en la madrugada del viernes 27 de noviembre, Diputados aprobó el Presupuesto en general con 137 votos afirmativos, 111 negativos y 3 abstenciones. En la votación en particular el oficialismo perdió el capítulo II (financiamiento universitario), donde se impuso el texto de la oposición con $11 billones (138 a 109), y el capítulo IV, que sube las partidas de INTA, INTI, SENASA y CONICET.",
    "fuente": {
-    "nombre": "Elonce, con datos de Ámbito (22 de noviembre)",
-    "url": "https://www.elonce.com/politica/congreso-presupuesto-2027-reforma-politica-y-santilli.htm"
+    "nombre": "Infobae (27 de noviembre)",
+    "url": "https://www.infobae.com/politica/2026/11/27/claves-del-presupuesto-2027-que-se-aprobo-y-que-se-modifico-en-la-maratonica-sesion-en-el-congreso/"
    }
   },
   {
    "id": "senado",
-   "fecha": null,
-   "fecha_texto": "A definir",
-   "estado": "pendiente",
+   "fecha": "2026-12-03",
+   "fecha_texto": "3 de diciembre: comisión (previsto); 17 de diciembre: sesión (previsto)",
+   "estado": "proximo",
    "titulo": "Tratamiento en el Senado",
-   "detalle": "Si Diputados lo aprueba, pasa al Senado para su revisión. Como el período ordinario termina el 30 de noviembre, el Senado lo trataría en sesiones extraordinarias, que el Poder Ejecutivo ya anunció que convocará.",
+   "detalle": "El Decreto 1433/2026 convocó a sesiones extraordinarias del 1° al 31 de diciembre. Según Los Primeros, Patricia Bullrich convocaría a la comisión de Presupuesto, que preside Agustín Monteverde, el jueves 3 de diciembre a las 12, con la presencia prevista del secretario de Hacienda Carlos Guberman, para sacar dictamen y llevar el proyecto al recinto el 17 de diciembre. Al 30 de noviembre la reunión de comisión no estaba convocada formalmente. El oficialismo y sus aliados buscan aprobarlo sin cambios, tal como salió de Diputados.",
    "fuente": {
-    "nombre": "Elonce, con datos de Ámbito (22 de noviembre)",
-    "url": "https://www.elonce.com/politica/congreso-presupuesto-2027-reforma-politica-y-santilli.htm"
+    "nombre": "Los Primeros (30 de noviembre)",
+    "url": "https://www.losprimeros.tv/politica/presupuesto-2027--el-oficialismo-busca-un-tratamiento-expres-en-el-senado-y-ve-imposible-modificar-un-articulo-clave_a6b0d3ed8c34cf90c9c0fad0f"
    }
   },
   {
@@ -85,6 +85,36 @@
  ],
  "cambios": [
   {
+   "fecha": "2026-11-27",
+   "tema": "Universidades (capítulo II)",
+   "estado": "Aprobado en Diputados, cambiado respecto del dictamen",
+   "detalle": "En la votación en particular, el texto del dictamen de mayoría (unos $7,35 billones para universidades nacionales) fue rechazado por 121 a 130, según elDiarioAR, y se aprobó con 138 votos a favor y 109 en contra el texto alternativo de la oposición, que lleva la partida a $11 billones, el monto que reclamaba el CIN. elDiarioAR lo identifica como artículo 11. Según Infobae, si el Senado lo confirma, el Gobierno tendrá que decidir entre aceptarlo o un veto parcial.",
+   "fuente": {
+    "nombre": "elDiarioAR (27 de noviembre)",
+    "url": "https://www.eldiarioar.com/politica/presupuesto-2027-tuvo-media-sancion-diputados-oposicion-logro-mayor-aumento-universidades-conicet-inti-inta-senasa_1_13697975.html"
+   }
+  },
+  {
+   "fecha": "2026-11-27",
+   "tema": "INTA, INTI, SENASA y CONICET (capítulo IV)",
+   "estado": "Aprobado en Diputados, cambiado respecto del dictamen",
+   "detalle": "El oficialismo también perdió la votación del capítulo IV: la oposición aumentó las partidas de INTA, INTI, SENASA y CONICET, financiadas con recursos equivalentes al 0,35% de la tasa estadística que pagan las importaciones. Las crónicas no informan el resultado numérico.",
+   "fuente": {
+    "nombre": "Infobae (27 de noviembre)",
+    "url": "https://www.infobae.com/politica/2026/11/27/claves-del-presupuesto-2027-que-se-aprobo-y-que-se-modifico-en-la-maratonica-sesion-en-el-congreso/"
+   }
+  },
+  {
+   "fecha": "2026-11-27",
+   "tema": "Otras modificaciones aprobadas en Diputados",
+   "estado": "Aprobado en Diputados",
+   "detalle": "Según Periodista 360, se eliminó el artículo que quitaba la actualización por inflación de la AUH y las asignaciones familiares; se sumaron $50.000 millones a la Jefatura de Gabinete para un plan de pasos fronterizos y $500 millones más para la Ley de Bosques; se autorizó deuda por USD 90 millones para el Belgrano Cargas en Salta; y se habilitó reasignar recursos del fideicomiso que se financia con el impuesto a los combustibles. Se mantuvieron la prórroga del régimen de autopartes hasta 2032 y el control de las concesiones viales por la Comisión Bicameral de Privatizaciones. El compromiso con el PRO por las deudas de coparticipación con la Ciudad no quedó en ningún artículo. elDiarioAR agrega $515 millones en subsidios al transporte de pasajeros del interior.",
+   "fuente": {
+    "nombre": "Periodista 360",
+    "url": "https://periodista360.com/el-presupuesto-2027-obtuvo-media-sancion-los-articulos-que-el-oficialismo-no-pudo-sostener/"
+   }
+  },
+  {
    "fecha": "2026-11-17",
    "tema": "Discapacidad (arts. 36 a 41)",
    "estado": "Incluido en el dictamen",
@@ -95,20 +125,20 @@
    }
   },
   {
-   "fecha": "2026-10-28",
+   "fecha": "2026-11-27",
    "tema": "AUH y asignaciones familiares (art. 17)",
-   "estado": "Reclamo de los aliados, sin texto formal",
-   "detalle": "El art. 17 del proyecto elimina la movilidad automática por inflación de la AUH; los bloques aliados pedían mantenerla. Las crónicas del dictamen del 17 de noviembre no informan cambios en este artículo.",
+   "estado": "Aprobado en Diputados",
+   "detalle": "El art. 17 del proyecto eliminaba la movilidad automática por inflación de la AUH y las asignaciones familiares; los aliados pedían mantenerla. Según Periodista 360, en la sesión del 26 y 27 de noviembre ese artículo fue eliminado.",
    "fuente": {
-    "nombre": "El Litoral",
-    "url": "https://www.ellitoral.com/politica/presupuesto2027-camaradediputados-negociaciones-tratamiento_0_AB2zQAYFNm.html"
+    "nombre": "Periodista 360",
+    "url": "https://periodista360.com/el-presupuesto-2027-obtuvo-media-sancion-los-articulos-que-el-oficialismo-no-pudo-sostener/"
    }
   },
   {
    "fecha": "2026-11-17",
    "tema": "Universidades, provincias y combustibles",
    "estado": "Sin cambios en el dictamen",
-   "detalle": "El art. 12 mantiene $7,3 billones para universidades nacionales, sin modificaciones según Canal 26; el CIN pedía al menos $11 billones. Provincias Unidas, que no firmó el dictamen, cuestiona las partidas universitarias y los fondos para las cajas previsionales provinciales. Las crónicas del dictamen no informan cambios en combustibles ni en los fondos para provincias.",
+   "detalle": "El art. 12 mantiene $7,3 billones para universidades nacionales, sin modificaciones según Canal 26; el CIN pedía al menos $11 billones. Provincias Unidas, que no firmó el dictamen, cuestiona las partidas universitarias y los fondos para las cajas previsionales provinciales. Las crónicas del dictamen no informan cambios en combustibles ni en los fondos para provincias. Este punto cambió en la sesión: ver la entrada sobre universidades del 27 de noviembre.",
    "fuente": {
     "nombre": "Canal 26 (17 de noviembre)",
     "url": "https://www.canal26.com/politica/2026/11/17/presupuesto-2027-el-gobierno-consiguio-dictamen-con-27-firmas-y-diputados-lo-debatira-el-25-de-noviembre/"
