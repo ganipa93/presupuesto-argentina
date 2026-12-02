@@ -24,7 +24,7 @@
    "jurisdiccion": "Ministerio de Economía",
    "credito_inicial": 8879050.1,
    "credito_vigente": 10392297.2,
-   "devengado": 8752433.9,
+   "devengado": 8752589.4,
    "pct_ejecutado": 84.2
   },
   {
@@ -66,7 +66,7 @@
    "jurisdiccion": "Jefatura de Gabinete de Ministros",
    "credito_inicial": 1263912.4,
    "credito_vigente": 1553247.6,
-   "devengado": 1128621.7,
+   "devengado": 1128624.3,
    "pct_ejecutado": 72.7
   },
   {
@@ -108,8 +108,8 @@
    "jurisdiccion": "Ministerio de Justicia",
    "credito_inicial": 218332.2,
    "credito_vigente": 331423.1,
-   "devengado": 221034.5,
-   "pct_ejecutado": 66.7
+   "devengado": 221548.6,
+   "pct_ejecutado": 66.8
   },
   {
    "jurisdiccion": "Ministerio de Desregulación y Transformación del Estado",
@@ -162,8 +162,8 @@
   },
   {
    "mes": 11,
-   "devengado": 11256399.6
+   "devengado": 11257071.8
   }
  ],
- "actualizado": "2026-11-29"
+ "actualizado": "2026-12-02"
 }
