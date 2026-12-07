@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-30",
+ "actualizado": "2026-12-07",
  "etapas": [
   {
    "id": "envio",
@@ -62,15 +62,27 @@
    }
   },
   {
-   "id": "senado",
+   "id": "senado-comision",
    "fecha": "2026-12-03",
-   "fecha_texto": "3 de diciembre: comisión (previsto); 17 de diciembre: sesión (previsto)",
-   "estado": "proximo",
-   "titulo": "Tratamiento en el Senado",
-   "detalle": "El Decreto 1433/2026 convocó a sesiones extraordinarias del 1° al 31 de diciembre. Según Los Primeros, Patricia Bullrich convocaría a la comisión de Presupuesto, que preside Agustín Monteverde, el jueves 3 de diciembre a las 12, con la presencia prevista del secretario de Hacienda Carlos Guberman, para sacar dictamen y llevar el proyecto al recinto el 17 de diciembre. Al 30 de noviembre la reunión de comisión no estaba convocada formalmente. El oficialismo y sus aliados buscan aprobarlo sin cambios, tal como salió de Diputados.",
+   "fecha_texto": "3 de diciembre",
+   "estado": "hecho",
+   "titulo": "Primera reunión en la Comisión de Presupuesto y Hacienda del Senado",
+   "detalle": "El jueves 3 de diciembre la comisión que preside Agustín Monteverde inició el tratamiento con la exposición del secretario de Hacienda, Carlos Guberman, quien advirtió que el Gobierno no contempla los recursos adicionales aprobados por Diputados. La Libertad Avanza postergó para la semana siguiente la firma del dictamen, mientras negocia con aliados y rectores el financiamiento universitario: el Gobierno proponía $7,3 billones, Diputados aprobó $11 billones y, según elDiarioAR, en las conversaciones circula una cifra intermedia de $9,5 billones, sin acuerdo.",
    "fuente": {
-    "nombre": "Los Primeros (30 de noviembre)",
-    "url": "https://www.losprimeros.tv/politica/presupuesto-2027--el-oficialismo-busca-un-tratamiento-expres-en-el-senado-y-ve-imposible-modificar-un-articulo-clave_a6b0d3ed8c34cf90c9c0fad0f"
+    "nombre": "elDiarioAR (3 de diciembre)",
+    "url": "https://www.eldiarioar.com/politica/senado-posterga-dictamen-presupuesto-2027-disputa-torno-financiamiento-universitario_1_13715747.html"
+   }
+  },
+  {
+   "id": "senado",
+   "fecha": "2026-12-10",
+   "fecha_texto": "10 de diciembre: dictamen (previsto); 17 de diciembre: sesión (previsto)",
+   "estado": "proximo",
+   "titulo": "Dictamen y votación en el Senado",
+   "detalle": "Según La Capital, la Comisión de Presupuesto y Hacienda se reunirá el jueves 10 de diciembre a las 15 para firmar dictamen, y la sesión en el recinto está prevista para el 17. Los aliados dicen que, si no hay acuerdo con las universidades, acompañarán el texto de Diputados. Si el Senado cambia el proyecto, vuelve a Diputados, que prevé sesionar el 22 de diciembre. Ninguna de estas fechas está convocada formalmente todavía.",
+   "fuente": {
+    "nombre": "La Capital (6 de diciembre)",
+    "url": "https://www.lacapital.com.ar/politica/semana-decisiva-el-senado-el-presupuesto-2027-el-financiamiento-universitario-el-centro-la-negociacion-n10296071.html"
    }
   },
   {
@@ -84,6 +96,16 @@
   }
  ],
  "cambios": [
+  {
+   "fecha": "2026-12-06",
+   "tema": "Universidades: negociación en el Senado",
+   "estado": "Anunciado, sin texto formal",
+   "detalle": "El Senado todavía no modificó el texto de Diputados ($11 billones para universidades). Según La Capital, el Ejecutivo propone subir la partida entre $1,5 y $1,7 billones, hasta cerca de $9 billones, más una reducción de aportes patronales que la llevaría a cerca de $10 billones; elDiarioAR menciona una cifra intermedia de $9,5 billones. Los aliados condicionan cualquier cambio a un acuerdo con los rectores. Guberman dijo que el proyecto original tenía un superávit financiero de 0,2% del PBI y que con los cambios de Diputados pasaría a un déficit de 0,6%. Según La Capital, Milei anticipó que vetará el aumento si se convierte en ley.",
+   "fuente": {
+    "nombre": "La Capital (6 de diciembre)",
+    "url": "https://www.lacapital.com.ar/politica/semana-decisiva-el-senado-el-presupuesto-2027-el-financiamiento-universitario-el-centro-la-negociacion-n10296071.html"
+   }
+  },
   {
    "fecha": "2026-11-27",
    "tema": "Universidades (capítulo II)",
