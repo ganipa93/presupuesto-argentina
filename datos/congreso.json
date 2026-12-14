@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-07",
+ "actualizado": "2026-12-14",
  "etapas": [
   {
    "id": "envio",
@@ -74,15 +74,39 @@
    }
   },
   {
-   "id": "senado",
+   "id": "senado-dictamen",
    "fecha": "2026-12-10",
-   "fecha_texto": "10 de diciembre: dictamen (previsto); 17 de diciembre: sesión (previsto)",
-   "estado": "proximo",
-   "titulo": "Dictamen y votación en el Senado",
-   "detalle": "Según La Capital, la Comisión de Presupuesto y Hacienda se reunirá el jueves 10 de diciembre a las 15 para firmar dictamen, y la sesión en el recinto está prevista para el 17. Los aliados dicen que, si no hay acuerdo con las universidades, acompañarán el texto de Diputados. Si el Senado cambia el proyecto, vuelve a Diputados, que prevé sesionar el 22 de diciembre. Ninguna de estas fechas está convocada formalmente todavía.",
+   "fecha_texto": "10 de diciembre",
+   "estado": "hecho",
+   "titulo": "Dictamen en la Comisión de Presupuesto y Hacienda del Senado",
+   "detalle": "El jueves 10 de diciembre el oficialismo firmó dictamen con 10 firmas: los cinco libertarios de la comisión (Monteverde, Bullrich, Atauche, Abdala y Olivera Lucero), Andrea Cristina (PRO), Silvana Schneider (UCR) y, en disidencia, Eduardo Vischi y Flavio Fama (UCR) y Carlos Espínola (Provincias Unidas). El dictamen modifica el texto de Diputados: baja la partida universitaria de $11 billones a $9,3 billones y repone el tope a los fondos de ARCA. Como el Senado cambia el proyecto, tendrá que volver a Diputados.",
    "fuente": {
-    "nombre": "La Capital (6 de diciembre)",
-    "url": "https://www.lacapital.com.ar/politica/semana-decisiva-el-senado-el-presupuesto-2027-el-financiamiento-universitario-el-centro-la-negociacion-n10296071.html"
+    "nombre": "Parlamentario (10 de diciembre)",
+    "url": "https://www.parlamentario.com/2026/12/10/con-la-modificacion-de-las-partidas-universitarias-el-senado-firmo-el-dictamen-del-presupuesto-2027/"
+   }
+  },
+  {
+   "id": "senado",
+   "fecha": "2026-12-17",
+   "fecha_texto": "17 de diciembre (previsto)",
+   "estado": "proximo",
+   "titulo": "Sesión y votación en el Senado",
+   "detalle": "Según Parlamentario e Infobae, la sesión en el recinto está prevista para el jueves 17 de diciembre, aunque todavía no está convocada formalmente. Si el Senado aprueba el texto con cambios, el proyecto vuelve a Diputados en segunda revisión; según Forbes Argentina, la Cámara baja lo votaría el 22 de diciembre.",
+   "fuente": {
+    "nombre": "Infobae (10 de diciembre)",
+    "url": "https://www.infobae.com/politica/2026/12/10/se-dictamino-el-presupuesto-2027-en-el-senado-y-se-aproxima-un-acuerdo-con-las-universidades/"
+   }
+  },
+  {
+   "id": "diputados-revision",
+   "fecha": null,
+   "fecha_texto": "22 de diciembre (previsto, sin convocatoria)",
+   "estado": "pendiente",
+   "titulo": "Vuelta a Diputados (segunda revisión)",
+   "detalle": "Si el Senado aprueba cambios, Diputados debe decidir si acepta las modificaciones o insiste con su texto original. Forbes Argentina menciona el 22 de diciembre como fecha prevista.",
+   "fuente": {
+    "nombre": "Forbes Argentina (10 de diciembre)",
+    "url": "https://www.forbesargentina.com/today/presupuesto-2027-gobierno-consiguio-dictamen-senado-buscara-aprobarlo-proxima-semana-n104383"
    }
   },
   {
@@ -96,6 +120,26 @@
   }
  ],
  "cambios": [
+  {
+   "fecha": "2026-12-10",
+   "tema": "Universidades: dictamen del Senado ($9,3 billones)",
+   "estado": "Incluido en el dictamen del Senado",
+   "detalle": "El dictamen baja la partida para universidades nacionales de los $11 billones aprobados por Diputados a $9,3 billones: los $7,3 billones del proyecto original más unos $1,95 billones de la Jurisdicción 91 (Obligaciones a Cargo del Tesoro), según explicó Monteverde. Según Infobae, el monto tendrá asignación específica y una planilla con el reparto entre las más de 40 universidades; la oposición cuestionó que quede en la Jurisdicción 91. Forbes Argentina agrega que el Ejecutivo extendería durante 2027 la reducción de aportes patronales de las universidades (unos $400.000 millones). Parlamentario dice que no hay confirmación formal de un acuerdo con el CIN; Infobae habla de un acuerdo con los rectores. Las crónicas no informan el número de artículo.",
+   "fuente": {
+    "nombre": "Parlamentario (10 de diciembre)",
+    "url": "https://www.parlamentario.com/2026/12/10/con-la-modificacion-de-las-partidas-universitarias-el-senado-firmo-el-dictamen-del-presupuesto-2027/"
+   }
+  },
+  {
+   "fecha": "2026-12-10",
+   "tema": "ARCA y organismos científicos (INTA, INTI, SENASA, CONICET)",
+   "estado": "Incluido en el dictamen del Senado",
+   "detalle": "A pedido del senador Andrada, el dictamen repone el tope a los fondos de ARCA que no figuraba en la versión de Diputados (Parlamentario lo vincula al artículo 22). Según Infobae habrá un \"enroque entre capítulos\" para sostener los fondos de INTA, INTI, SENASA y CONICET, y Forbes Argentina dice que se mantienen los aumentos aprobados en Diputados. Vischi pidió quitar el artículo 21 del texto de Diputados (financiamiento del INTA con el 1,5% de las exportaciones); las crónicas no confirman si quedó afuera.",
+   "fuente": {
+    "nombre": "Infobae (10 de diciembre)",
+    "url": "https://www.infobae.com/politica/2026/12/10/se-dictamino-el-presupuesto-2027-en-el-senado-y-se-aproxima-un-acuerdo-con-las-universidades/"
+   }
+  },
   {
    "fecha": "2026-12-06",
    "tema": "Universidades: negociación en el Senado",
