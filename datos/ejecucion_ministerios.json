@@ -1,8 +1,8 @@
 {
  "ejercicio": 2026,
  "ultimo_mes": 12,
- "ultimo_mes_completo": 11,
- "mes_parcial": true,
+ "ultimo_mes_completo": 12,
+ "mes_parcial": false,
  "fuente": "Presupuesto Abierto (Ministerio de Economía), API de crédito",
  "unidad": "millones de pesos",
  "filas": [
@@ -10,78 +10,78 @@
    "jurisdiccion": "Ministerio de Capital Humano",
    "credito_inicial": 84953712.8,
    "credito_vigente": 99205277.4,
-   "devengado": 86297934.2,
-   "pct_ejecutado": 87.0
+   "devengado": 95245548.4,
+   "pct_ejecutado": 96.0
   },
   {
    "jurisdiccion": "Servicio de la Deuda Pública",
    "credito_inicial": 14118044.2,
    "credito_vigente": 18221057.2,
-   "devengado": 15292206.7,
+   "devengado": 15292214.9,
    "pct_ejecutado": 83.9
   },
   {
    "jurisdiccion": "Ministerio de Economía",
    "credito_inicial": 8879050.1,
    "credito_vigente": 10392297.2,
-   "devengado": 9069746.7,
-   "pct_ejecutado": 87.3
+   "devengado": 9225766.7,
+   "pct_ejecutado": 88.8
   },
   {
    "jurisdiccion": "Ministerio de Salud",
    "credito_inicial": 7402959.0,
    "credito_vigente": 9476064.8,
-   "devengado": 7891117.8,
-   "pct_ejecutado": 83.3
+   "devengado": 7915029.4,
+   "pct_ejecutado": 83.5
   },
   {
    "jurisdiccion": "Ministerio de Seguridad Nacional",
    "credito_inicial": 7575435.2,
    "credito_vigente": 9104014.8,
-   "devengado": 7911723.4,
-   "pct_ejecutado": 86.9
+   "devengado": 7951794.3,
+   "pct_ejecutado": 87.3
   },
   {
    "jurisdiccion": "Ministerio de Defensa",
    "credito_inicial": 5699658.5,
    "credito_vigente": 6917976.1,
-   "devengado": 6390491.7,
-   "pct_ejecutado": 92.4
+   "devengado": 6407500.4,
+   "pct_ejecutado": 92.6
   },
   {
    "jurisdiccion": "Obligaciones a Cargo del Tesoro",
    "credito_inicial": 12403243.4,
    "credito_vigente": 6138240.2,
-   "devengado": 4826417.0,
-   "pct_ejecutado": 78.6
+   "devengado": 4828937.0,
+   "pct_ejecutado": 78.7
   },
   {
    "jurisdiccion": "Poder Judicial de la Nación",
    "credito_inicial": 2135209.0,
    "credito_vigente": 2658378.3,
-   "devengado": 2299042.0,
+   "devengado": 2300778.1,
    "pct_ejecutado": 86.5
   },
   {
    "jurisdiccion": "Jefatura de Gabinete de Ministros",
    "credito_inicial": 1263912.4,
-   "credito_vigente": 1548247.6,
-   "devengado": 1196507.7,
-   "pct_ejecutado": 77.3
+   "credito_vigente": 1530847.4,
+   "devengado": 1197478.8,
+   "pct_ejecutado": 78.2
   },
   {
    "jurisdiccion": "Ministerio Público",
    "credito_inicial": 835392.3,
    "credito_vigente": 1101774.9,
-   "devengado": 983928.1,
+   "devengado": 984372.1,
    "pct_ejecutado": 89.3
   },
   {
    "jurisdiccion": "Poder Legislativo Nacional",
    "credito_inicial": 674012.9,
    "credito_vigente": 951151.1,
-   "devengado": 815721.6,
-   "pct_ejecutado": 85.8
+   "devengado": 833524.5,
+   "pct_ejecutado": 87.6
   },
   {
    "jurisdiccion": "Ministerio de Relaciones Exteriores, Comercio Internacional y Culto",
@@ -93,29 +93,29 @@
   {
    "jurisdiccion": "Ministerio del Interior",
    "credito_inicial": 835138.3,
-   "credito_vigente": 658153.5,
-   "devengado": 540351.0,
-   "pct_ejecutado": 82.1
+   "credito_vigente": 675553.7,
+   "devengado": 542025.7,
+   "pct_ejecutado": 80.2
   },
   {
    "jurisdiccion": "Presidencia de la Nación",
    "credito_inicial": 396555.1,
    "credito_vigente": 592489.7,
-   "devengado": 511942.6,
-   "pct_ejecutado": 86.4
+   "devengado": 512591.3,
+   "pct_ejecutado": 86.5
   },
   {
    "jurisdiccion": "Ministerio de Justicia",
    "credito_inicial": 218332.2,
    "credito_vigente": 331423.1,
-   "devengado": 267663.7,
-   "pct_ejecutado": 80.8
+   "devengado": 268229.5,
+   "pct_ejecutado": 80.9
   },
   {
    "jurisdiccion": "Ministerio de Desregulación y Transformación del Estado",
    "credito_inicial": 25135.0,
    "credito_vigente": 24743.8,
-   "devengado": 19850.3,
+   "devengado": 19853.5,
    "pct_ejecutado": 80.2
   }
  ],
@@ -166,8 +166,8 @@
   },
   {
    "mes": 12,
-   "devengado": 2613882.2
+   "devengado": 11824882.2
   }
  ],
- "actualizado": "2026-12-16"
+ "actualizado": "2026-12-17"
 }

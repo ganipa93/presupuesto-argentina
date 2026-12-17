@@ -130,5 +130,11 @@
   "titulo": "Ejecución 2026 actualizada con datos de noviembre",
   "texto": "Con datos de Presupuesto Abierto, el Estado nacional lleva gastado el 83% de lo autorizado para 2026. Mirá qué programas van más atrasados.",
   "link": "/ejecucion-2026"
+ },
+ {
+  "fecha": "2026-12-17",
+  "titulo": "Ejecución 2026 actualizada con datos de diciembre",
+  "texto": "Con datos de Presupuesto Abierto, el Estado nacional lleva gastado el 92% de lo autorizado para 2026. Mirá qué programas van más atrasados.",
+  "link": "/ejecucion-2026"
  }
 ]
