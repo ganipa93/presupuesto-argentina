@@ -10,113 +10,113 @@
    "jurisdiccion": "Ministerio de Capital Humano",
    "credito_inicial": 84953712.8,
    "credito_vigente": 99205277.4,
-   "devengado": 96374884.4,
-   "pct_ejecutado": 97.1
+   "devengado": 96616101.8,
+   "pct_ejecutado": 97.4
   },
   {
    "jurisdiccion": "Servicio de la Deuda Pública",
    "credito_inicial": 14118044.2,
    "credito_vigente": 18221057.2,
-   "devengado": 16575775.0,
-   "pct_ejecutado": 91.0
+   "devengado": 17003525.1,
+   "pct_ejecutado": 93.3
   },
   {
    "jurisdiccion": "Ministerio de Economía",
    "credito_inicial": 8879050.1,
    "credito_vigente": 10392297.2,
-   "devengado": 9239540.2,
-   "pct_ejecutado": 88.9
+   "devengado": 9348140.6,
+   "pct_ejecutado": 90.0
   },
   {
    "jurisdiccion": "Ministerio de Salud",
    "credito_inicial": 7402959.0,
    "credito_vigente": 9476064.8,
-   "devengado": 7950986.7,
-   "pct_ejecutado": 83.9
+   "devengado": 7980827.0,
+   "pct_ejecutado": 84.2
   },
   {
    "jurisdiccion": "Ministerio de Seguridad Nacional",
    "credito_inicial": 7575435.2,
    "credito_vigente": 9104014.8,
-   "devengado": 7959490.0,
-   "pct_ejecutado": 87.4
+   "devengado": 8127475.1,
+   "pct_ejecutado": 89.3
   },
   {
    "jurisdiccion": "Ministerio de Defensa",
    "credito_inicial": 5699658.5,
    "credito_vigente": 6917976.1,
-   "devengado": 6416320.5,
-   "pct_ejecutado": 92.7
+   "devengado": 6447159.0,
+   "pct_ejecutado": 93.2
   },
   {
    "jurisdiccion": "Obligaciones a Cargo del Tesoro",
    "credito_inicial": 12403243.4,
    "credito_vigente": 6138240.2,
-   "devengado": 4880687.9,
-   "pct_ejecutado": 79.5
+   "devengado": 5097768.1,
+   "pct_ejecutado": 83.0
   },
   {
    "jurisdiccion": "Poder Judicial de la Nación",
    "credito_inicial": 2135209.0,
    "credito_vigente": 2658378.3,
-   "devengado": 2348788.6,
-   "pct_ejecutado": 88.4
+   "devengado": 2421709.3,
+   "pct_ejecutado": 91.1
   },
   {
    "jurisdiccion": "Jefatura de Gabinete de Ministros",
    "credito_inicial": 1263912.4,
    "credito_vigente": 1530847.4,
-   "devengado": 1199537.3,
-   "pct_ejecutado": 78.4
+   "devengado": 1206667.1,
+   "pct_ejecutado": 78.8
   },
   {
    "jurisdiccion": "Ministerio Público",
    "credito_inicial": 835392.3,
    "credito_vigente": 1101774.9,
-   "devengado": 984663.6,
-   "pct_ejecutado": 89.4
+   "devengado": 1010726.2,
+   "pct_ejecutado": 91.7
   },
   {
    "jurisdiccion": "Poder Legislativo Nacional",
    "credito_inicial": 674012.9,
    "credito_vigente": 951151.1,
-   "devengado": 839961.2,
-   "pct_ejecutado": 88.3
+   "devengado": 845935.2,
+   "pct_ejecutado": 88.9
   },
   {
    "jurisdiccion": "Ministerio de Relaciones Exteriores, Comercio Internacional y Culto",
    "credito_inicial": 653503.0,
    "credito_vigente": 722552.1,
-   "devengado": 650958.2,
-   "pct_ejecutado": 90.1
+   "devengado": 652410.6,
+   "pct_ejecutado": 90.3
   },
   {
    "jurisdiccion": "Ministerio del Interior",
    "credito_inicial": 835138.3,
    "credito_vigente": 675553.7,
-   "devengado": 543702.3,
-   "pct_ejecutado": 80.5
+   "devengado": 546076.2,
+   "pct_ejecutado": 80.8
   },
   {
    "jurisdiccion": "Presidencia de la Nación",
    "credito_inicial": 396555.1,
    "credito_vigente": 592489.7,
-   "devengado": 512950.5,
-   "pct_ejecutado": 86.6
+   "devengado": 517560.3,
+   "pct_ejecutado": 87.4
   },
   {
    "jurisdiccion": "Ministerio de Justicia",
    "credito_inicial": 218332.2,
    "credito_vigente": 331423.1,
-   "devengado": 269504.8,
-   "pct_ejecutado": 81.3
+   "devengado": 278217.3,
+   "pct_ejecutado": 83.9
   },
   {
    "jurisdiccion": "Ministerio de Desregulación y Transformación del Estado",
    "credito_inicial": 25135.0,
    "credito_vigente": 24743.8,
-   "devengado": 19853.5,
-   "pct_ejecutado": 80.2
+   "devengado": 21552.0,
+   "pct_ejecutado": 87.1
   }
  ],
  "mensual": [
@@ -166,8 +166,8 @@
   },
   {
    "mes": 12,
-   "devengado": 14419436.1
+   "devengado": 15773682.2
   }
  ],
- "actualizado": "2026-12-18"
+ "actualizado": "2026-12-20"
 }
