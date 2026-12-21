@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-14",
+ "actualizado": "2026-12-21",
  "etapas": [
   {
    "id": "envio",
@@ -88,25 +88,25 @@
   {
    "id": "senado",
    "fecha": "2026-12-17",
-   "fecha_texto": "17 de diciembre (previsto)",
-   "estado": "proximo",
-   "titulo": "Sesión y votación en el Senado",
-   "detalle": "Según Parlamentario e Infobae, la sesión en el recinto está prevista para el jueves 17 de diciembre, aunque todavía no está convocada formalmente. Si el Senado aprueba el texto con cambios, el proyecto vuelve a Diputados en segunda revisión; según Forbes Argentina, la Cámara baja lo votaría el 22 de diciembre.",
+   "fecha_texto": "17 de diciembre",
+   "estado": "hecho",
+   "titulo": "El Senado aprueba el Presupuesto con cambios",
+   "detalle": "En su primera sesión extraordinaria, tras un debate de más de 10 horas, el Senado aprobó el jueves 17 de diciembre el Presupuesto en general con 44 votos afirmativos, 27 negativos y 1 abstención. El artículo 11 (universidades) se aprobó 43 a 27, con 1 abstención, con la cifra del dictamen en lugar de los $11 billones de Diputados. Como el Senado modificó el texto, el proyecto vuelve a Diputados.",
    "fuente": {
-    "nombre": "Infobae (10 de diciembre)",
-    "url": "https://www.infobae.com/politica/2026/12/10/se-dictamino-el-presupuesto-2027-en-el-senado-y-se-aproxima-un-acuerdo-con-las-universidades/"
+    "nombre": "Parlamentario (17 de diciembre)",
+    "url": "https://www.parlamentario.com/2026/12/17/senado-se-aprobo-en-general-el-presupuesto-2027-que-regresara-con-cambios-a-diputados/"
    }
   },
   {
    "id": "diputados-revision",
-   "fecha": null,
-   "fecha_texto": "22 de diciembre (previsto, sin convocatoria)",
-   "estado": "pendiente",
+   "fecha": "2026-12-22",
+   "fecha_texto": "22 de diciembre, 15 h",
+   "estado": "proximo",
    "titulo": "Vuelta a Diputados (segunda revisión)",
-   "detalle": "Si el Senado aprueba cambios, Diputados debe decidir si acepta las modificaciones o insiste con su texto original. Forbes Argentina menciona el 22 de diciembre como fecha prevista.",
+   "detalle": "La Secretaría Parlamentaria convocó el viernes 18 de diciembre, a pedido del diputado Gabriel Bornoroni y otros legisladores, a una sesión especial para el martes 22 de diciembre a las 15. Diputados debe pronunciarse sobre las modificaciones del Senado: aceptarlas o insistir con su texto original. En el temario también están los cambios del Senado al Súper RIGI, el régimen de cabotaje y marina mercante, la ley contra el juego ilegal y el mercado de carbono.",
    "fuente": {
-    "nombre": "Forbes Argentina (10 de diciembre)",
-    "url": "https://www.forbesargentina.com/today/presupuesto-2027-gobierno-consiguio-dictamen-senado-buscara-aprobarlo-proxima-semana-n104383"
+    "nombre": "Análisis Digital (20 de diciembre)",
+    "url": "https://www.analisisdigital.com.ar/nacionales/2026/12/20/diputados-sesionara-el-martes-para-tratar-el-presupuesto-2027-y-el-super-rigi"
    }
   },
   {
@@ -120,6 +120,26 @@
   }
  ],
  "cambios": [
+  {
+   "fecha": "2026-12-17",
+   "tema": "Universidades (art. 11): versión del Senado",
+   "estado": "Aprobado en el Senado, cambiado respecto de Diputados",
+   "detalle": "El Senado aprobó el art. 11 por 43 a 27, con 1 abstención: $7,3 billones más unos $1,9 billones con cargo a la Jurisdicción 91, Programa 99, en lugar de los $11 billones de Diputados. Parlamentario y Ámbito hablan de un total de $9,3 billones; Infobae habla de $9,7 billones porque suma unos $0,4 billones de alivio en cargas patronales. Según Parlamentario, los fondos \"no podrán ser reducidos ni reasignados\" durante el ejercicio y se reparten 90% para personal y 10% para funcionamiento, con transferencias trimestrales e informe trimestral al Congreso. Diputados debe aceptar este cambio o insistir con su texto.",
+   "fuente": {
+    "nombre": "Parlamentario (17 de diciembre)",
+    "url": "https://www.parlamentario.com/2026/12/17/senado-se-aprobo-en-general-el-presupuesto-2027-que-regresara-con-cambios-a-diputados/"
+   }
+  },
+  {
+   "fecha": "2026-12-17",
+   "tema": "Otros cambios del Senado: ARCA, ENARD, El Niño y pensiones",
+   "estado": "Aprobado en el Senado",
+   "detalle": "Según Infobae y Diario Norte: se restituye el límite de 1,9% al financiamiento de ARCA con fondos coparticipables que no figuraba en el texto de Diputados (las crónicas no dan el número de artículo); en el art. 1, a pedido de Carlos Espínola, sube la partida del ENARD a $45.000 millones; se incorpora un art. 17 bis, propuesto por Eduardo Vischi, sobre la emergencia por El Niño, que permite reasignar partidas para los afectados (aprobado por unanimidad, 72 votos); y el art. 35 (pensiones no contributivas) se aprobó 43 a 29 sin la propuesta del PJ. Se mantienen los refuerzos para INTA, INTI, SENASA y CONICET aprobados en Diputados; las crónicas no informan si cambió el art. 21.",
+   "fuente": {
+    "nombre": "Infobae (18 de diciembre)",
+    "url": "https://www.infobae.com/politica/2026/12/18/presupuesto-2027-el-senado-aprobo-los-cambios-en-los-fondos-universitarios-y-el-proyecto-vuelve-a-diputados/"
+   }
+  },
   {
    "fecha": "2026-12-10",
    "tema": "Universidades: dictamen del Senado ($9,3 billones)",
