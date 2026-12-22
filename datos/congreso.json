@@ -100,31 +100,41 @@
   {
    "id": "diputados-revision",
    "fecha": "2026-12-22",
-   "fecha_texto": "22 de diciembre, 15 h",
-   "estado": "proximo",
-   "titulo": "Vuelta a Diputados (segunda revisión)",
-   "detalle": "La Secretaría Parlamentaria convocó el viernes 18 de diciembre, a pedido del diputado Gabriel Bornoroni y otros legisladores, a una sesión especial para el martes 22 de diciembre a las 15. Diputados debe pronunciarse sobre las modificaciones del Senado: aceptarlas o insistir con su texto original. En el temario también están los cambios del Senado al Súper RIGI, el régimen de cabotaje y marina mercante, la ley contra el juego ilegal y el mercado de carbono.",
+   "fecha_texto": "22 de diciembre",
+   "estado": "hecho",
+   "titulo": "Diputados acepta los cambios del Senado y sanciona el Presupuesto",
+   "detalle": "En la sesión especial del martes 22 de diciembre, Diputados convalidó los cambios que había hecho el Senado, con 144 votos afirmativos, 6 negativos y 85 abstenciones, según La Nación. Así quedó sancionado el Presupuesto 2027, con $9,3 billones para las universidades nacionales en lugar de los $11 billones que había votado Diputados en noviembre. Todavía no hay un acta oficial de la votación que se pueda consultar.",
    "fuente": {
-    "nombre": "Análisis Digital (20 de diciembre)",
-    "url": "https://www.analisisdigital.com.ar/nacionales/2026/12/20/diputados-sesionara-el-martes-para-tratar-el-presupuesto-2027-y-el-super-rigi"
+    "nombre": "La Nación (22 de diciembre)",
+    "url": "https://www.lanacion.com.ar/politica/tras-varias-concesiones-el-gobierno-logro-sancionar-el-presupuesto-2027-nid22122026/"
    }
   },
   {
    "id": "ley",
    "fecha": null,
    "fecha_texto": "A definir",
-   "estado": "pendiente",
-   "titulo": "Sanción y promulgación",
-   "detalle": "Con la aprobación de las dos cámaras, el Poder Ejecutivo lo promulga y se publica en el Boletín Oficial.",
+   "estado": "proximo",
+   "titulo": "Promulgación y publicación en el Boletín Oficial",
+   "detalle": "Con la sanción de las dos cámaras, el Poder Ejecutivo tiene 10 días hábiles para promulgar la ley o vetarla en todo o en parte. Después se publica en el Boletín Oficial con su número de ley.",
    "fuente": null
   }
  ],
  "cambios": [
   {
+   "fecha": "2026-12-22",
+   "tema": "Diputados acepta todos los cambios del Senado",
+   "estado": "Sancionado",
+   "detalle": "Diputados convalidó los cambios del Senado por 144 a 6, con 85 abstenciones, según La Nación, en lugar de insistir con su texto de noviembre. Quedan los $9,3 billones para universidades del Senado y no los $11 billones que había aprobado Diputados. Falta la promulgación del Poder Ejecutivo y la publicación en el Boletín Oficial.",
+   "fuente": {
+    "nombre": "La Nación (22 de diciembre)",
+    "url": "https://www.lanacion.com.ar/politica/tras-varias-concesiones-el-gobierno-logro-sancionar-el-presupuesto-2027-nid22122026/"
+   }
+  },
+  {
    "fecha": "2026-12-17",
    "tema": "Universidades (art. 11): versión del Senado",
-   "estado": "Aprobado en el Senado, cambiado respecto de Diputados",
-   "detalle": "El Senado aprobó el art. 11 por 43 a 27, con 1 abstención: $7,3 billones más unos $1,9 billones con cargo a la Jurisdicción 91, Programa 99, en lugar de los $11 billones de Diputados. Parlamentario y Ámbito hablan de un total de $9,3 billones; Infobae habla de $9,7 billones porque suma unos $0,4 billones de alivio en cargas patronales. Según Parlamentario, los fondos \"no podrán ser reducidos ni reasignados\" durante el ejercicio y se reparten 90% para personal y 10% para funcionamiento, con transferencias trimestrales e informe trimestral al Congreso. Diputados debe aceptar este cambio o insistir con su texto.",
+   "estado": "Sancionado: Diputados aceptó el texto del Senado",
+   "detalle": "El Senado aprobó el art. 11 por 43 a 27, con 1 abstención: $7,3 billones más unos $1,9 billones con cargo a la Jurisdicción 91, Programa 99, en lugar de los $11 billones de Diputados. Parlamentario y Ámbito hablan de un total de $9,3 billones; Infobae habla de $9,7 billones porque suma unos $0,4 billones de alivio en cargas patronales. Según Parlamentario, los fondos \"no podrán ser reducidos ni reasignados\" durante el ejercicio y se reparten 90% para personal y 10% para funcionamiento, con transferencias trimestrales e informe trimestral al Congreso. El 22 de diciembre Diputados aceptó este cambio.",
    "fuente": {
     "nombre": "Parlamentario (17 de diciembre)",
     "url": "https://www.parlamentario.com/2026/12/17/senado-se-aprobo-en-general-el-presupuesto-2027-que-regresara-con-cambios-a-diputados/"
@@ -133,7 +143,7 @@
   {
    "fecha": "2026-12-17",
    "tema": "Otros cambios del Senado: ARCA, ENARD, El Niño y pensiones",
-   "estado": "Aprobado en el Senado",
+   "estado": "Sancionado: Diputados aceptó el texto del Senado",
    "detalle": "Según Infobae y Diario Norte: se restituye el límite de 1,9% al financiamiento de ARCA con fondos coparticipables que no figuraba en el texto de Diputados (las crónicas no dan el número de artículo); en el art. 1, a pedido de Carlos Espínola, sube la partida del ENARD a $45.000 millones; se incorpora un art. 17 bis, propuesto por Eduardo Vischi, sobre la emergencia por El Niño, que permite reasignar partidas para los afectados (aprobado por unanimidad, 72 votos); y el art. 35 (pensiones no contributivas) se aprobó 43 a 29 sin la propuesta del PJ. Se mantienen los refuerzos para INTA, INTI, SENASA y CONICET aprobados en Diputados; las crónicas no informan si cambió el art. 21.",
    "fuente": {
     "nombre": "Infobae (18 de diciembre)",
