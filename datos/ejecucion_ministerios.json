@@ -24,15 +24,15 @@
    "jurisdiccion": "Ministerio de Economía",
    "credito_inicial": 8879050.1,
    "credito_vigente": 10392297.2,
-   "devengado": 9348140.6,
+   "devengado": 9348850.3,
    "pct_ejecutado": 90.0
   },
   {
    "jurisdiccion": "Ministerio de Salud",
    "credito_inicial": 7402959.0,
    "credito_vigente": 9476064.8,
-   "devengado": 7980827.0,
-   "pct_ejecutado": 84.2
+   "devengado": 8057864.5,
+   "pct_ejecutado": 85.0
   },
   {
    "jurisdiccion": "Ministerio de Seguridad Nacional",
@@ -45,7 +45,7 @@
    "jurisdiccion": "Ministerio de Defensa",
    "credito_inicial": 5699658.5,
    "credito_vigente": 6917976.1,
-   "devengado": 6447159.0,
+   "devengado": 6447334.9,
    "pct_ejecutado": 93.2
   },
   {
@@ -101,8 +101,8 @@
    "jurisdiccion": "Presidencia de la Nación",
    "credito_inicial": 396555.1,
    "credito_vigente": 592489.7,
-   "devengado": 517560.3,
-   "pct_ejecutado": 87.4
+   "devengado": 519178.8,
+   "pct_ejecutado": 87.6
   },
   {
    "jurisdiccion": "Ministerio de Justicia",
@@ -166,8 +166,8 @@
   },
   {
    "mes": 12,
-   "devengado": 15773682.2
+   "devengado": 15853223.8
   }
  ],
- "actualizado": "2026-12-20"
+ "actualizado": "2026-12-22"
 }
