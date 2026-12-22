@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-21",
+ "actualizado": "2026-12-22",
  "etapas": [
   {
    "id": "envio",
@@ -91,10 +91,10 @@
    "fecha_texto": "17 de diciembre",
    "estado": "hecho",
    "titulo": "El Senado aprueba el Presupuesto con cambios",
-   "detalle": "En su primera sesión extraordinaria, tras un debate de más de 10 horas, el Senado aprobó el jueves 17 de diciembre el Presupuesto en general con 44 votos afirmativos, 27 negativos y 1 abstención. El artículo 11 (universidades) se aprobó 43 a 27, con 1 abstención, con la cifra del dictamen en lugar de los $11 billones de Diputados. Como el Senado modificó el texto, el proyecto vuelve a Diputados.",
+   "detalle": "En su primera sesión extraordinaria, que empezó el jueves 17 de diciembre pasadas las 11 y duró 15 horas, el Senado aprobó el Presupuesto con modificaciones: 44 votos afirmativos, 27 negativos y 1 abstención. Sumó $1,95 billones para las universidades nacionales a los $7,35 billones originales, un total de $9,3 billones en lugar de los $11 billones de Diputados, y restituyó el límite de 1,9% de la recaudación para el financiamiento de ARCA. También cambió fondos para organismos científicos y técnicos, salud, discapacidad y prestaciones previsionales. Como el Senado modificó el texto, el proyecto vuelve a Diputados.",
    "fuente": {
-    "nombre": "Parlamentario (17 de diciembre)",
-    "url": "https://www.parlamentario.com/2026/12/17/senado-se-aprobo-en-general-el-presupuesto-2027-que-regresara-con-cambios-a-diputados/"
+    "nombre": "Senado de la Nación (18 de diciembre)",
+    "url": "https://www.senado.gob.ar/prensa/24730/noticias"
    }
   },
   {
