@@ -302,6 +302,11 @@ a.t{{display:flex;flex-direction:column;gap:10px;padding:14px 16px;border:1px so
                 f'<button type="button" class="btn mini" data-copiar="{cid}">Copiar código</button></details>')
 
     def dataset(self, nombre, descripcion, ruta):
+        # Google exige que «description» de un Dataset tenga entre 50 y 5000 caracteres.
+        descripcion = " ".join(descripcion.split())
+        if len(descripcion) < 50:
+            descripcion = f"{nombre}. {descripcion} Datos oficiales del Presupuesto nacional de Argentina (Oficina Nacional de Presupuesto).".replace("  ", " ")
+        descripcion = descripcion[:5000]
         return {"@context": "https://schema.org", "@type": "Dataset", "name": nombre, "description": descripcion, "url": self.site + ruta,
                 "inLanguage": "es-AR", "isAccessibleForFree": True, "license": "https://creativecommons.org/licenses/by/4.0/",
                 "spatialCoverage": "Argentina", "temporalCoverage": "2026/2027",
@@ -376,7 +381,7 @@ a.t{{display:flex;flex-direction:column;gap:10px;padding:14px 16px;border:1px so
         titulo = f"{x['n']} ({org}): presupuesto 2027 y gasto 2026"
         self.pagina(ruta, titulo, desc.strip()[:300], "\n".join(cuerpo),
                     [("Inicio", "/"), ("Todos los programas", "/gasto"), (x["j"], f"/gasto#{slug(x['j'])}"), (x["n"], ruta)], img,
-                    self.dataset(titulo, desc.strip(), ruta), h1=x["n"])
+                    self.dataset(titulo, f"Programa «{x['n']}» de {org} en el Proyecto de Presupuesto 2027 y la Ley 27.798 (2026). {desc.strip()}", ruta), h1=x["n"])
 
     # ---------- organismo fuera de los programas ----------
     def ente(self, x, hermanos):
