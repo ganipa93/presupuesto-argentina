@@ -31,9 +31,15 @@ def main():
                 problemas.append(f"{nombre}: link roto {u}")
         for m in re.findall(r'<script type="application/ld\+json">(.*?)</script>', s, re.S):
             try:
-                json.loads(m)
+                ld = json.loads(m)
             except ValueError as e:
                 problemas.append(f"{nombre}: JSON-LD inválido ({e})")
+                continue
+            items = ld.get("@graph", [ld]) if isinstance(ld, dict) else ld
+            for it in items:
+                # Google exige entre 50 y 5000 caracteres en la descripción de un Dataset
+                if isinstance(it, dict) and it.get("@type") == "Dataset" and not 50 <= len(it.get("description", "")) <= 5000:
+                    problemas.append(f"{nombre}: descripción del Dataset con {len(it.get('description', ''))} caracteres (Google pide 50 a 5000)")
     print(f"{len(paginas)} páginas revisadas, {len(problemas)} problemas")
     for p in problemas[:50]:
         print(" -", p)
